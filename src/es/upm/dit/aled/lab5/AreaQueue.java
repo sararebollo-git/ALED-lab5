@@ -26,13 +26,13 @@ public class AreaQueue extends Area { //una cola que deriva de la clase Area
 		this.waitQueue.add(p); //se añade al paciente a la lista de espera
 		while(this.numPatients>=this.capacity || this.waitQueue.peek() != p) { //ademas, aqui se le pregunta a la cola de espera a quien le toca y si es distinto del paciente este tendra que esperar.
 			try { //con el wait usar siempre un try catch
-				wait(); //se le hace esperar
+				wait(); //se le hace esperar 
 			}catch(InterruptedException e) {}
 		}
 	this.waitQueue.remove(); //una vez ha entrado al Area se le tiene que borrar de la lista de espera
 	this.waiting--; //si no ha entrado en el while se le tiene que restar el tiempo que ha estado esperando innecesariamente
 	this.numPatients++; //por lo contrario, el paciente entra y se incrementa el numero de pacientes
-	}
+	} 
 }
 
-
+ 

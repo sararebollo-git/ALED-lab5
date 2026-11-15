@@ -151,7 +151,7 @@ public class Patient extends Thread {
 			Thread.currentThread().interrupt(); // Restore interrupted status
 		}
 	}
-
+ 
 	/**
 	 * Executes the Patient's behavior. It follows their protocol by being attended
 	 * at the current location and then moving onto the next, until the last step of

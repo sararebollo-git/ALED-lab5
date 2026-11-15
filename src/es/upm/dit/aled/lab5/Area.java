@@ -112,7 +112,7 @@ public class Area {
 		this.numPatients--; //se reduce numero de pacientes
 		notifyAll(); //y en salida hay que notificarlo siempre a todas las hebras
 	}
-
+ 
 	/**
 	 * Thread safe method that allows a Patient to exit the area. After the Patient
 	 * has left, this method notifys all waiting Patients.

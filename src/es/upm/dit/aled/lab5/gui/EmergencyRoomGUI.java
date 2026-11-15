@@ -188,7 +188,7 @@ public class EmergencyRoomGUI {
                 g2d.drawString(waitingStr, waitingTextX, waitingTextY);
                 
                 // Restore original font
-                g2d.setFont(originalFont);           
+                g2d.setFont(originalFont);            
             }
 
             // Draw Patients
