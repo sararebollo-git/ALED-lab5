@@ -171,8 +171,6 @@ public class Patient extends Thread {
 			advanceProtocol(); //avanzo en el protocolo
 		}
 		EmergencyRoomGUI.getInstance().removePatient(this);
-	}
-
-		// TODO
-	}
+	}	
+}
 

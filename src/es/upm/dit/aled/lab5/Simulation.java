@@ -59,5 +59,5 @@ public class Simulation {
 			er.waitForDischarge(p);
 		}
 		System.out.println("All patients processed. Simulation finished.");
-	}
+	} 
 }
