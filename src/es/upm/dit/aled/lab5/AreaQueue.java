@@ -13,8 +13,8 @@ import es.upm.dit.aled.lab5.gui.Position2D;
  * @author rgarciacarmona
  */
 public class AreaQueue extends Area { //una cola que deriva de la clase Area
-	private Queue<Patient> waitQueue; //crear un nuevo atribute de la clase paciente
-	
+	private Queue<Patient> waitQueue; //crear un nuevo atribute de la clase paciente 
+	 
 	//creamos el constructor con los mismos atributos que la clase de la que hereda
 	public AreaQueue(String name, int time, int capacity, Position2D position) {
 		super(name, time, capacity, position); //con super llamamos a la clase padre

@@ -22,7 +22,7 @@ public class EmergencyRoom {
 	private Map<String, Area> areas;
 	private Map<Integer, Patient> patients;
 
-	/**
+	/** 
 	 * Builds a new EmergencyRoom
 	 */
 	public EmergencyRoom() {

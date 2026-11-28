@@ -120,7 +120,7 @@ public class Area {
 	 * @param p The patient that wants to enter.
 	 */
 	// TODO method exit
-	
+	 
 	/**
 	 * Returns the capacity of the Area. This method must be thread safe.
 	 * 

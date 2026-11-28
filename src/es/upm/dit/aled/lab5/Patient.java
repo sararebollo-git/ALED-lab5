@@ -169,7 +169,7 @@ public class Patient extends Thread {
 			attendedAtLocation(); //se atiende al paciente
 			this.location.exit(this); //despues de ser atendido se invoca metodo salir
 			advanceProtocol(); //avanzo en el protocolo
-		}
+		} 
 		EmergencyRoomGUI.getInstance().removePatient(this);
 	}	
 }
